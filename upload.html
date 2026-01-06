@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create - YouTube</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📺</text></svg>">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="flex-div">
+        <div class="nav-left flex-div">
+            <a href="homepage.html"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z'/%3E%3C/svg%3E" class="menu-icon"></a>
+            <a href="homepage.html"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='30' viewBox='0 0 90 30'%3E%3Crect width='90' height='30' fill='%23FF0000' rx='4'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-size='14' font-weight='bold'%3EYOUTUBE%3C/text%3E%3C/svg%3E" class="logo"></a>
+        </div>
+        <div class="nav-middle flex-div">
+            <div class="search-box flex-div">
+                <input type="text" placeholder="Search">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E">
+            </div>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z'/%3E%3Cpath fill='%23606060' d='M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z'/%3E%3C/svg%3E" class="mic-icon">
+        </div>
+        <div class="nav-right flex-div">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z'/%3E%3C/svg%3E">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z'/%3E%3C/svg%3E">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z'/%3E%3C/svg%3E">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23FF0000'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='white' font-family='Arial' font-size='14' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E" class="user-icon">
+        </div>
+    </nav>
+
+    <!-- Upload Container -->
+    <div class="upload-container">
+        <div class="upload-header">
+            <h1>Create</h1>
+        </div>
+
+        <div class="upload-form">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z'/%3E%3C/svg%3E" alt="Upload Icon">
+                </div>
+                <p>Drag and drop video files here</p>
+                <p class="or-text">or</p>
+                <button class="browse-btn" onclick="document.getElementById('videoFile').click()">Select files</button>
+                <input type="file" id="videoFile" accept="video/*" style="display: none;" onchange="handleFileSelect(event)">
+            </div>
+
+            <div class="video-preview" id="videoPreview" style="display: none;">
+                <video id="previewVideo" controls width="100%" height="300"></video>
+                <button class="remove-video" onclick="removeVideo()">Remove</button>
+            </div>
+
+            <div class="upload-details" id="uploadDetails" style="display: none;">
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" placeholder="Add title" maxlength="100">
+                    <div class="char-count"><span id="titleCount">0</span>/100</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" placeholder="Add description" rows="3" maxlength="5000"></textarea>
+                    <div class="char-count"><span id="descCount">0</span>/5000</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tags">Tags</label>
+                    <input type="text" id="tags" placeholder="Add tags (comma separated)">
+                </div>
+
+                <div class="form-group">
+                    <label>Visibility</label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="visibility" value="public" checked> Public
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="visibility" value="private"> Private
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="visibility" value="unlisted"> Unlisted
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button class="cancel-btn" type="button" onclick="clearUploads()">Clear All Uploads</button>
+                    <button class="upload-btn" onclick="uploadVideo()">Upload Video</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Function to clear all uploads
+        function clearUploads() {
+            if (confirm('Are you sure you want to clear all uploaded videos? This cannot be undone.')) {
+                localStorage.removeItem('uploadedVideos');
+                alert('All uploaded videos have been cleared.');
+            }
+        }
+        // Handle file selection
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (file && file.type.startsWith('video/')) {
+                showVideoPreview(file);
+            } else {
+                alert('Please select a valid video file.');
+            }
+        }
+
+        // Show video preview
+        function showVideoPreview(file) {
+            const previewVideo = document.getElementById('previewVideo');
+            const videoPreview = document.getElementById('videoPreview');
+            const uploadDetails = document.getElementById('uploadDetails');
+            const uploadArea = document.getElementById('uploadArea');
+
+            const url = URL.createObjectURL(file);
+            previewVideo.src = url;
+
+            uploadArea.style.display = 'none';
+            videoPreview.style.display = 'block';
+            uploadDetails.style.display = 'block';
+        }
+
+        // Remove video
+        function removeVideo() {
+            const previewVideo = document.getElementById('previewVideo');
+            const videoPreview = document.getElementById('videoPreview');
+            const uploadDetails = document.getElementById('uploadDetails');
+            const uploadArea = document.getElementById('uploadArea');
+            const videoFile = document.getElementById('videoFile');
+
+            previewVideo.src = '';
+            videoFile.value = '';
+
+            videoPreview.style.display = 'none';
+            uploadDetails.style.display = 'none';
+            uploadArea.style.display = 'block';
+        }
+
+        // Update character counts
+        document.getElementById('title').addEventListener('input', function() {
+            document.getElementById('titleCount').textContent = this.value.length;
+        });
+
+        document.getElementById('description').addEventListener('input', function() {
+            document.getElementById('descCount').textContent = this.value.length;
+        });
+
+        // Upload video function (simulated)
+        function uploadVideo() {
+            const title = document.getElementById('title').value.trim();
+            const description = document.getElementById('description').value.trim();
+            const videoFileInput = document.getElementById('videoFile');
+            const videoFile = videoFileInput.files[0];
+
+            if (!title) {
+                alert('Please add a title for your video.');
+                return;
+            }
+
+            if (!videoFile) {
+                alert('Please select a video file to upload.');
+                return;
+            }
+
+            // Simulate upload process
+            const uploadBtn = document.querySelector('.upload-btn');
+            uploadBtn.textContent = 'Uploading...';
+            uploadBtn.disabled = true;
+
+            // For this frontend demo, we'll temporarily store the file in a global variable
+            // so it can be accessed when the video page loads (this only works in same session)
+            window.uploadedVideoFile = videoFile;
+
+            // Simulate upload delay
+            setTimeout(() => {
+                alert('Video uploaded successfully! It will be available on the homepage shortly.');
+
+                // In a real application, this would save the video file to a server
+                // For this frontend demo, we'll store video metadata in localStorage
+                const videoData = {
+                    title: title,
+                    description: description || 'No description',
+                    timestamp: new Date().getTime(),
+                    id: Date.now(), // Unique ID for the video
+                    fileName: videoFile.name,
+                    fileSize: videoFile.size,
+                    fileType: videoFile.type
+                    // Note: We can't store the actual file in localStorage for later playback
+                    // In a real app, this would be the actual URL to the uploaded video file
+                };
+
+                // Save to localStorage
+                let videos = JSON.parse(localStorage.getItem('uploadedVideos')) || [];
+                videos.unshift(videoData); // Add to beginning of array to show newest first
+                localStorage.setItem('uploadedVideos', JSON.stringify(videos));
+
+                // Reset form
+                uploadBtn.textContent = 'Upload Video';
+                uploadBtn.disabled = false;
+
+                // Reset the form
+                removeVideo();
+                document.getElementById('title').value = '';
+                document.getElementById('description').value = '';
+                document.getElementById('tags').value = '';
+                document.getElementById('titleCount').textContent = '0';
+                document.getElementById('descCount').textContent = '0';
+
+                // Redirect to homepage after a short delay
+                setTimeout(() => {
+                    window.location.href = 'homepage.html';
+                }, 1000);
+            }, 3000);
+        }
+
+        // Drag and drop functionality
+        const uploadArea = document.getElementById('uploadArea');
+
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, preventDefaults, false);
+        });
+
+        function preventDefaults(e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+
+        ['dragenter', 'dragover'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, highlight, false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, unhighlight, false);
+        });
+
+        function highlight(e) {
+            uploadArea.style.borderColor = '#f00';
+            uploadArea.style.backgroundColor = '#fff5f5';
+        }
+
+        function unhighlight(e) {
+            uploadArea.style.borderColor = '#ddd';
+            uploadArea.style.backgroundColor = 'white';
+        }
+
+        uploadArea.addEventListener('drop', handleDrop, false);
+
+        function handleDrop(e) {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+
+            if (files.length) {
+                const file = files[0];
+                if (file.type.startsWith('video/')) {
+                    document.getElementById('videoFile').files = files;
+                    showVideoPreview(file);
+                } else {
+                    alert('Please drop a valid video file.');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

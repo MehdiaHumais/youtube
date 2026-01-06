@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📺</text></svg>">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="flex-div">
+        <div class="nav-left flex-div">
+            <a href="#" onclick="toggleSidebar(); return false;"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z'/%3E%3C/svg%3E" class="menu-icon"></a>
+            <a href="homepage.html"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='30' viewBox='0 0 90 30'%3E%3Crect width='90' height='30' fill='%23FF0000' rx='4'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-size='14' font-weight='bold'%3EYOUTUBE%3C/text%3E%3C/svg%3E" class="logo"></a>
+        </div>
+        <div class="nav-middle flex-div">
+            <div class="search-box flex-div">
+                <input type="text" placeholder="Search">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E">
+            </div>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z'/%3E%3Cpath fill='%23606060' d='M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z'/%3E%3C/svg%3E" class="mic-icon">
+        </div>
+        <div class="nav-right flex-div">
+            <a href="upload.html"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z'/%3E%3C/svg%3E"></a>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z'/%3E%3C/svg%3E">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23606060' d='M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z'/%3E%3C/svg%3E">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23FF0000'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='white' font-family='Arial' font-size='14' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E" class="user-icon">
+        </div>
+    </nav>
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar">
+        <div class="sidebar-item active">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z'/%3E%3C/svg%3E">
+            <span>Home</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M10 16v-6h4v6h5v-8h3L12 3 2 12h3v8z'/%3E%3C/svg%3E">
+            <span>Shorts</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M10 16L5 12l5-4v3h5v2h-5v3zm9 0V8h-5v2h3v2h-3v2h5z'/%3E%3C/svg%3E">
+            <span>Subscriptions</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V7h10v2zm-4 4H9v-2h6v2zm4-6H9V5h10v2z'/%3E%3C/svg%3E">
+            <span>Library</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/%3E%3C/svg%3E">
+            <span>History</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z'/%3E%3C/svg%3E">
+            <span>Watch Later</span>
+        </div>
+        <div class="sidebar-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M7 6V8H9V6H7ZM11 6V8H13V6H11ZM15 6V8H17V6H15ZM7 10V12H9V10H7ZM11 10V12H13V10H11ZM15 10V12H17V10H15ZM7 14V16H9V14H7ZM11 14V16H13V14H11ZM15 14V16H17V14H15ZM7 18V20H9V18H7ZM11 18V20H13V18H11Z'/%3E%3C/svg%3E">
+            <span>Liked Videos</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Category Filters -->
+        <div class="category-filters">
+            <button class="category-btn active">All</button>
+            <button class="category-btn">Music</button>
+            <button class="category-btn">Gaming</button>
+            <button class="category-btn">Live</button>
+            <button class="category-btn">JavaScript</button>
+            <button class="category-btn">React</button>
+            <button class="category-btn">Computer Science</button>
+            <button class="category-btn">Podcasts</button>
+            <button class="category-btn">Cooking</button>
+            <button class="category-btn">Sports</button>
+            <button class="category-btn">News</button>
+            <button class="category-btn">Fashion</button>
+            <button class="category-btn">Learning</button>
+        </div>
+
+        <!-- Video Grid -->
+        <div class="video-grid">
+            <!-- Video Card 1 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3EVideo%3C/text%3E%3Crect x='20' y='70' width='80' height='20' fill='%23cccccc'/%3E%3Ctext x='60' y='85' text-anchor='middle' fill='%23666' font-family='Arial' font-size='10'%3E10:30%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">10:30</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Learn JavaScript in 1 Hour - Complete Beginner Tutorial</h3>
+                        <p class="channel-name">Coding Academy</p>
+                        <p class="video-meta">2.3M views • 2 days ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 2 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ELive%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration live">LIVE</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Gaming Live Stream - New Game Release!</h3>
+                        <p class="channel-name">GameMaster Pro</p>
+                        <p class="video-meta">45K watching</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 3 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ETutorial%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">15:45</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>React Hooks Explained - useState, useEffect, useRef</h3>
+                        <p class="channel-name">React Masters</p>
+                        <p class="video-meta">1.8M views • 1 week ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 4 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3EMusic%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">4:20</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>New Song Release - Official Music Video</h3>
+                        <p class="channel-name">Music Artists</p>
+                        <p class="video-meta">12M views • 3 days ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 5 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ETutorial%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">22:18</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Data Structures and Algorithms - Complete Guide</h3>
+                        <p class="channel-name">Computer Science Hub</p>
+                        <p class="video-meta">890K views • 1 month ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 6 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ECooking%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">8:35</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Easy Dinner Recipes - 5 Quick Meals in 30 Minutes</h3>
+                        <p class="channel-name">Cooking with Love</p>
+                        <p class="video-meta">560K views • 2 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 7 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ESports%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">12:45</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Top 10 Sports Highlights of the Week</h3>
+                        <p class="channel-name">Sports Central</p>
+                        <p class="video-meta">2.1M views • 1 day ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+
+            <!-- Video Card 8 -->
+            <a href="index.html" class="video-card-link">
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3ELearning%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                    <span class="duration">30:15</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-icon">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EC%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                    </div>
+                    <div class="video-details">
+                        <h3>Machine Learning Crash Course - From Beginner to Advanced</h3>
+                        <p class="channel-name">AI Learning Academy</p>
+                        <p class="video-meta">1.5M views • 3 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Add interactivity to category buttons
+        document.querySelectorAll('.category-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.category-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Add sidebar item active state
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Toggle sidebar functionality
+        function toggleSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+
+            if (window.innerWidth <= 900) {
+                // Mobile: toggle visibility
+                sidebar.classList.toggle('active');
+            } else {
+                // Desktop: toggle collapsed state
+                sidebar.classList.toggle('collapsed');
+            }
+        }
+
+        // Handle window resize to adjust sidebar
+        window.addEventListener('resize', function() {
+            const sidebar = document.querySelector('.sidebar');
+
+            if (window.innerWidth <= 900) {
+                // On mobile, sidebar should be hidden by default
+                sidebar.classList.remove('active');
+                sidebar.classList.remove('collapsed');
+            } else {
+                // On desktop, ensure sidebar is visible and not collapsed by default
+                sidebar.classList.remove('active');
+                sidebar.classList.remove('collapsed');
+            }
+        });
+
+        // Initialize sidebar state on page load
+        window.addEventListener('load', function() {
+            const sidebar = document.querySelector('.sidebar');
+
+            if (window.innerWidth <= 900) {
+                sidebar.classList.remove('active');
+            }
+        });
+        // Function to load uploaded videos
+        function loadUploadedVideos() {
+            try {
+                const videoGrid = document.querySelector('.video-grid');
+                const uploadedVideos = JSON.parse(localStorage.getItem('uploadedVideos')) || [];
+
+                // Create container for uploaded videos
+                let uploadedVideosHTML = '';
+
+                // Add uploaded videos to the HTML string
+                uploadedVideos.forEach((video, index) => {
+                    uploadedVideosHTML += `
+                        <a href="index.html?videoId=${video.id}" class="video-card-link">
+                            <div class="video-card">
+                                <div class="thumbnail">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0f0f0'/%3E%3Crect x='20' y='20' width='100' height='40' fill='%23cccccc'/%3E%3Ctext x='70' y='45' text-anchor='middle' fill='%23666' font-family='Arial' font-size='12'%3EUploaded%3C/text%3E%3C/svg%3E" alt="Video Thumbnail">
+                                    <span class="duration">NEW</span>
+                                </div>
+                                <div class="video-info">
+                                    <div class="channel-icon">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23cccccc'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='%23666' font-family='Arial' font-size='14' font-weight='bold'%3EU%3C/text%3E%3C/svg%3E" alt="Channel Icon">
+                                    </div>
+                                    <div class="video-details">
+                                        <h3>${video.title}</h3>
+                                        <p class="channel-name">You</p>
+                                        <p class="video-meta">Just uploaded</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    `;
+                });
+
+                // Insert uploaded videos at the beginning of the grid
+                videoGrid.innerHTML = uploadedVideosHTML + videoGrid.innerHTML;
+            } catch (error) {
+                console.error('Error loading uploaded videos:', error);
+            }
+        }
+
+        // Load uploaded videos when page loads
+        document.addEventListener('DOMContentLoaded', loadUploadedVideos);
+    </script>
+</body>
+</html>
